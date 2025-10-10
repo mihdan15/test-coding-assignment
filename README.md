@@ -70,7 +70,7 @@ ai-story-generator/
 
 ```bash
 git clone https://github.com/mihdan15/test-coding-assignment.git
-cd ai-story-generator
+cd test-coding-assignment
 ```
 
 ---
